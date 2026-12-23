@@ -20,8 +20,6 @@ parametric-residential-complex/
 │   └── parametric_residential_complex.scad
 ├── renders/
 │   ├── 01_overview_isometric.jpg
-│   ├── 02_site_plan_top.png
-│   └── 03_podium_section_cut.png
 ├── LICENSE
 └── README.md
 ```
