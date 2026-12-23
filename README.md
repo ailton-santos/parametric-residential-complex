@@ -20,7 +20,6 @@ parametric-residential-complex/
 │   └── parametric_residential_complex.scad
 ├── renders/
 │   ├── 01_overview_isometric.jpg
-├── LICENSE
 └── README.md
 ```
 
@@ -68,6 +67,3 @@ openscad -o renders/03_podium_section_cut.png \
 - **Towers & Podium:** Dual high-rise towers with cantilevered glass balconies, horizontal slab reveals, podium curtain walls, and mechanical roof crowns.
 - **Aquatic Complex:** 24.5 m lap pool with wet-deck loungers, in-pool palm planters, kids pool, timber sun decks, and bronze pergolas.
 - **Sports & Recreation:** Regulation-proportioned clay tennis court with perimeter fencing, sand court arena, gourmet BBQ pavilion, private plunge-pool house, kids playground, and pet agility park.
-
-## License
-Distributed under the MIT License. See `LICENSE` for more information.
